@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Clinic - Admin Portal Login</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f0f4f8; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+    .card { background: #fff; padding: 32px; border-radius: 10px; box-shadow: 0 4px 16px rgba(0,0,0,0.1); width: 360px; }
+    h2 { margin-top: 0; color: #1e3a8a; text-align: center; }
+    label { display: block; margin: 12px 0 6px; font-weight: bold; color: #334155; }
+    input { width: 100%; padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box; }
+    button { width: 100%; margin-top: 20px; padding: 12px; background: #1e3a8a; color: #fff; border: none; border-radius: 6px; font-size: 16px; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+    #msg { margin-top: 12px; text-align: center; color: #dc2626; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Admin Portal Login</h2>
+    <form id="loginForm">
+      <label for="email">Admin Email</label>
+      <input type="email" id="email" value="admin@smartclinic.com" required />
+      <label for="password">Password</label>
+      <input type="password" id="password" value="admin123" required />
+      <button type="submit">Sign In as Admin</button>
+    </form>
+    <div id="msg"></div>
+  </div>
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const res = await fetch('/api/admin/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          email: document.getElementById('email').value,
+          password: document.getElementById('password').value
+        })
+      });
+      const data = await res.json();
+      if (res.ok) {
+        localStorage.setItem('adminToken', data.token);
+        window.location.href = '/admin-dashboard.html';
+      } else {
+        document.getElementById('msg').textContent = data.message || 'Login failed';
+      }
+    });
+  </script>
+</body>
+</html>

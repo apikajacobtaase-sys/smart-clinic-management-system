@@ -1,0 +1,16 @@
+C:\Users\Administrator\Desktop\smart-clinic-management-system\app\src\main\java\com\project\back_end\BackEndApplication.java
+C:\Users\Administrator\Desktop\smart-clinic-management-system\app\src\main\java\com\project\back_end\controllers\DoctorController.java
+C:\Users\Administrator\Desktop\smart-clinic-management-system\app\src\main\java\com\project\back_end\controllers\PortalController.java
+C:\Users\Administrator\Desktop\smart-clinic-management-system\app\src\main\java\com\project\back_end\controllers\PrescriptionController.java
+C:\Users\Administrator\Desktop\smart-clinic-management-system\app\src\main\java\com\project\back_end\models\app\src\main\java\com\project\back_end\models\Patient.java
+C:\Users\Administrator\Desktop\smart-clinic-management-system\app\src\main\java\com\project\back_end\models\Appointment.java
+C:\Users\Administrator\Desktop\smart-clinic-management-system\app\src\main\java\com\project\back_end\models\Doctor.java
+C:\Users\Administrator\Desktop\smart-clinic-management-system\app\src\main\java\com\project\back_end\models\Prescription.java
+C:\Users\Administrator\Desktop\smart-clinic-management-system\app\src\main\java\com\project\back_end\repo\DoctorRepository.java
+C:\Users\Administrator\Desktop\smart-clinic-management-system\app\src\main\java\com\project\back_end\repo\PatientRepository.java
+C:\Users\Administrator\Desktop\smart-clinic-management-system\app\src\main\java\com\project\back_end\repositories\AppointmentRepository.java
+C:\Users\Administrator\Desktop\smart-clinic-management-system\app\src\main\java\com\project\back_end\repositories\PrescriptionRepository.java
+C:\Users\Administrator\Desktop\smart-clinic-management-system\app\src\main\java\com\project\back_end\services\AppointmentService.java
+C:\Users\Administrator\Desktop\smart-clinic-management-system\app\src\main\java\com\project\back_end\services\DoctorService.java
+C:\Users\Administrator\Desktop\smart-clinic-management-system\app\src\main\java\com\project\back_end\services\PrescriptionService.java
+C:\Users\Administrator\Desktop\smart-clinic-management-system\app\src\main\java\com\project\back_end\services\TokenService.java
